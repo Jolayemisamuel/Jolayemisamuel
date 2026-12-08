@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Core Focus Areas: Application Security, DevSecOps and Automation, Full-Stack and AI Security">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lineCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="lineEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="lineIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Application Security -->
+  <g transform="translate(0, 0)">
+    <rect width="384" height="218" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="24" y="0" width="96" height="3.5" rx="2" fill="url(#lineCyan)"/>
+    <!-- Shield icon -->
+    <rect x="24" y="26" width="42" height="42" rx="10" fill="#06b6d4" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <path d="M45 36 L55 39.8 V46.6 C55 52.2 50.8 56 45 57.8 C39.2 56 35 52.2 35 46.6 V39.8 Z" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M41.5 46.8 L44 49.3 L49 44" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="24" y="100" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Application Security</text>
+    <text x="24" y="128" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Threat modeling, secure design reviews,</text>
+    <text x="24" y="149" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">vulnerability triage, and developer-first</text>
+    <text x="24" y="170" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">remediation across web &amp; API surfaces.</text>
+    <text x="24" y="198" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">OWASP · SAST / DAST · SCA · Code Review</text>
+  </g>
+
+  <!-- Card 2: DevSecOps & Cloud -->
+  <g transform="translate(408, 0)">
+    <rect width="384" height="218" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="24" y="0" width="96" height="3.5" rx="2" fill="url(#lineEmerald)"/>
+    <!-- Pipeline / Lock icon -->
+    <rect x="24" y="26" width="42" height="42" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35"/>
+    <rect x="36" y="45" width="18" height="13" rx="3" fill="none" stroke="#34d399" stroke-width="2"/>
+    <path d="M40 45 V41 A5 5 0 0 1 50 41 V45" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="45" cy="51.5" r="1.7" fill="#34d399"/>
+
+    <text x="24" y="100" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">DevSecOps &amp; Automation</text>
+    <text x="24" y="128" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Embedding automated security guardrails</text>
+    <text x="24" y="149" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">directly into CI/CD pipelines, containers,</text>
+    <text x="24" y="170" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">and cloud workflows without slowing teams.</text>
+    <text x="24" y="198" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">CI/CD Gates · Docker · Secrets · Hardening</text>
+  </g>
+
+  <!-- Card 3: Software & AI Security -->
+  <g transform="translate(816, 0)">
+    <rect width="384" height="218" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="24" y="0" width="96" height="3.5" rx="2" fill="url(#lineIndigo)"/>
+    <!-- Code icon -->
+    <rect x="24" y="26" width="42" height="42" rx="10" fill="#6366f1" fill-opacity="0.15" stroke="#818cf8" stroke-opacity="0.35"/>
+    <path d="M40 42 L34.5 47 L40 52" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 42 L55.5 47 L50 52" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="47" y1="39.5" x2="43" y2="54.5" stroke="#818cf8" stroke-width="2" stroke-linecap="round"/>
+
+    <text x="24" y="100" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Engineering &amp; AI Security</text>
+    <text x="24" y="128" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Building full-stack &amp; ERP systems while</text>
+    <text x="24" y="149" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">exploring autonomous pentesting, OSINT,</text>
+    <text x="24" y="170" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">and AI-driven codebase intelligence.</text>
+    <text x="24" y="198" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">.NET · Node.js · Python · AI Security</text>
+  </g>
+</svg>
