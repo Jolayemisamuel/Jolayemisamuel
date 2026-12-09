@@ -3,10 +3,10 @@
 </div>
 
 <p align="center">
+  <a href="https://jolayemisamuel.github.io/"><img src="https://img.shields.io/badge/Portfolio-jolayemisamuel.github.io-06b6d4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jolayemi-samuel-adewunmi-b06bb3125/"><img src="https://img.shields.io/badge/LinkedIn-Jolayemi_Samuel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/Samuelson_A"><img src="https://img.shields.io/badge/X-@Samuelson__A-0b1324?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
   <a href="mailto:sjolayemi@gmail.com"><img src="https://img.shields.io/badge/Email-sjolayemi%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Jolayemisamuel"><img src="https://img.shields.io/badge/GitHub-Jolayemisamuel-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
